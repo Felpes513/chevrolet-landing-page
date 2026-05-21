@@ -1,0 +1,38 @@
+.app {
+  width: 100%;
+  min-height: 100vh;
+  background: #08090c;
+}
+
+.temporary-section {
+  min-height: 100vh;
+  padding: 120px 8%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.temporary-section span {
+  margin-bottom: 18px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.24em;
+  color: #b88a17;
+}
+
+.temporary-section h2 {
+  max-width: 800px;
+  font-size: clamp(2.4rem, 5vw, 5rem);
+  line-height: 0.98;
+  letter-spacing: -0.06em;
+}
+
+.light-section {
+  background: #f5f4f0;
+  color: #111111;
+}
+
+.dark-section {
+  background: #08090c;
+  color: #ffffff;
+}
