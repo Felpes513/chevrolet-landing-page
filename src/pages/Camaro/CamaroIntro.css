@@ -1,0 +1,119 @@
+.camaro-intro {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: #000;
+  animation: camaro-intro-reveal 4.4s cubic-bezier(0.65, 0, 0.35, 1) forwards;
+}
+
+.camaro-intro__animation {
+  width: min(100vw, 1200px);
+  overflow: visible;
+}
+
+.camaro-intro__line,
+.camaro-intro__logo {
+  fill: none;
+  stroke: #fff;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.camaro-intro__line {
+  stroke-width: 1.25;
+  transform-box: fill-box;
+  animation: camaro-intro-line 4.4s cubic-bezier(0.65, 0, 0.35, 1) forwards;
+}
+
+.camaro-intro__line--left {
+  transform-origin: right center;
+}
+
+.camaro-intro__line--right {
+  transform-origin: left center;
+}
+
+.camaro-intro__logo {
+  stroke-width: 1.5;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.22));
+  animation: camaro-intro-logo 4.4s cubic-bezier(0.65, 0, 0.35, 1) forwards;
+}
+
+@keyframes camaro-intro-line {
+  0% {
+    opacity: 0;
+    transform: scaleX(0);
+  }
+  8% {
+    opacity: 1;
+  }
+  27%,
+  62% {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+  82%,
+  100% {
+    opacity: 0;
+    transform: scaleX(0);
+  }
+}
+
+@keyframes camaro-intro-logo {
+  0%,
+  25% {
+    opacity: 0;
+    stroke-dashoffset: 1;
+  }
+  32% {
+    opacity: 1;
+  }
+  50%,
+  62% {
+    opacity: 1;
+    stroke-dashoffset: 0;
+  }
+  82%,
+  100% {
+    opacity: 0;
+    stroke-dashoffset: -1;
+  }
+}
+
+@keyframes camaro-intro-reveal {
+  0%,
+  84% {
+    opacity: 1;
+    visibility: visible;
+  }
+  100% {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+@media (max-width: 600px) {
+  .camaro-intro__animation {
+    width: 150vw;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .camaro-intro {
+    animation-duration: 700ms;
+  }
+
+  .camaro-intro__line,
+  .camaro-intro__logo {
+    animation: none;
+    opacity: 1;
+    transform: none;
+    stroke-dashoffset: 0;
+  }
+}

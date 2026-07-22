@@ -108,6 +108,7 @@ function Vehicles() {
           category: "Esportivo",
           description: "Ícone de potência, estilo e esportividade Chevrolet.",
           image: camaro,
+          link: "/veiculos/camaro",
         },
       ],
     },

@@ -1,0 +1,319 @@
+.camaro-hero {
+  position: relative;
+  min-height: 100vh;
+  background: #f4f4f1;
+  color: #111111;
+  overflow: hidden;
+}
+
+.camaro-hero__container {
+  width: min(1440px, calc(100% - 64px));
+  margin: 0 auto;
+}
+
+.camaro-hero__intro {
+  max-width: 780px;
+  padding-bottom: 42px;
+}
+
+.camaro-hero__eyebrow {
+  display: block;
+  margin-bottom: 14px;
+  color: #b68214;
+  font-size: 0.72rem;
+  font-weight: 900;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+}
+
+.camaro-hero__title {
+  margin: 0 0 18px;
+  color: #111111;
+  font-family: "Inter Tight", sans-serif;
+  font-size: clamp(4rem, 8vw, 7.4rem);
+  font-weight: 900;
+  line-height: 0.88;
+  letter-spacing: -0.09em;
+}
+
+.camaro-hero__description {
+  max-width: 660px;
+  margin: 0;
+  color: #3f3f3f;
+  font-family: "Manrope", sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.75;
+}
+
+.camaro-hero__image {
+  width: 100%;
+  height: auto;
+  min-height: 560px;
+  object-fit: initial;
+  object-position: initial;
+  display: block;
+  will-change: transform;
+  animation: camaroColorFade 0.35s ease both;
+  transition:
+    transform 0.35s ease,
+    opacity 0.35s ease;
+}
+
+.camaro-hero__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  will-change: transform;
+  animation: camaroColorFade 0.35s ease both;
+  transition:
+    transform 0.35s ease,
+    opacity 0.35s ease;
+}
+
+@keyframes camaroColorFade {
+  from {
+    opacity: 0.45;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.camaro-hero__bottom {
+  padding: 28px 0 42px;
+  background: #f4f4f1;
+}
+
+.camaro-hero__bottom-inner {
+  width: min(1440px, calc(100% - 64px));
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(280px, 1fr) auto minmax(380px, 1fr);
+  align-items: center;
+  gap: 36px;
+}
+
+.camaro-hero__selected-color {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.camaro-hero__selected-color span {
+  color: #777777;
+  font-size: 0.72rem;
+  font-weight: 900;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.camaro-hero__selected-color strong {
+  color: #111111;
+  font-family: "Inter Tight", sans-serif;
+  font-size: clamp(1.35rem, 2vw, 1.75rem);
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.camaro-hero__colors {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+}
+
+.camaro-hero__color-button {
+  position: relative;
+  width: 19px;
+  height: 19px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--color);
+  cursor: pointer;
+  box-shadow:
+    inset 0 0 0 1px rgba(0, 0, 0, 0.2),
+    0 0 0 0 transparent;
+  transition:
+    transform 0.22s ease,
+    box-shadow 0.22s ease;
+}
+
+.camaro-hero__color-button:hover {
+  transform: translateY(-2px) scale(1.08);
+}
+
+.camaro-hero__color-button--active {
+  box-shadow:
+    inset 0 0 0 1px rgba(0, 0, 0, 0.18),
+    0 0 0 5px #f4f4f1,
+    0 0 0 7px #747474;
+}
+
+.camaro-hero__actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 34px;
+}
+
+.camaro-hero__primary-button {
+  min-width: 360px;
+  min-height: 58px;
+  border: 1px solid #c9941a;
+  color: #111111;
+  background: transparent;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.92rem;
+  font-weight: 900;
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.camaro-hero__primary-button:hover {
+  background: #111111;
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.camaro-hero__link-button {
+  color: #111111;
+  font-size: 0.92rem;
+  font-weight: 900;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.camaro-hero__features {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid #d6d6d6;
+  background: #ffffff;
+}
+
+.camaro-hero__features article {
+  min-height: 150px;
+  padding: 36px 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-right: 1px solid #d6d6d6;
+  text-align: center;
+}
+
+.camaro-hero__features article:last-child {
+  border-right: 0;
+}
+
+.camaro-hero__features h3 {
+  max-width: 300px;
+  margin: 0 0 14px;
+  color: #111111;
+  font-family: "Inter Tight", sans-serif;
+  font-size: clamp(1.28rem, 2vw, 1.85rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.camaro-hero__features span {
+  color: #555555;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+@media (max-width: 1100px) {
+  .camaro-hero__container,
+  .camaro-hero__bottom-inner {
+    width: calc(100% - 48px);
+  }
+
+  .camaro-hero__bottom-inner {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    text-align: center;
+  }
+
+  .camaro-hero__selected-color {
+    align-items: center;
+  }
+
+  .camaro-hero__actions {
+    justify-content: center;
+  }
+
+  .camaro-hero__features {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .camaro-hero__features article:nth-child(2n) {
+    border-right: 0;
+  }
+
+  .camaro-hero__features article {
+    border-bottom: 1px solid #d6d6d6;
+  }
+
+  .camaro-hero__features article:nth-last-child(-n + 2) {
+    border-bottom: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .camaro-hero {
+    padding-top: 125px;
+  }
+
+  .camaro-hero__container,
+  .camaro-hero__bottom-inner {
+    width: calc(100% - 40px);
+  }
+
+  .camaro-hero__intro {
+    padding-bottom: 34px;
+  }
+
+  .camaro-hero__title {
+    font-size: clamp(3.4rem, 17vw, 5.4rem);
+  }
+
+  .camaro-hero__description {
+    font-size: 1rem;
+  }
+
+  .camaro-hero__media {
+    height: clamp(330px, 50vh, 520px);
+  }
+
+  .camaro-hero__actions {
+    width: 100%;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .camaro-hero__primary-button {
+    width: 100%;
+    min-width: auto;
+  }
+
+  .camaro-hero__features {
+    grid-template-columns: 1fr;
+  }
+
+  .camaro-hero__features article {
+    border-right: 0;
+    border-bottom: 1px solid #d6d6d6;
+  }
+
+  .camaro-hero__features article:last-child {
+    border-bottom: 0;
+  }
+}

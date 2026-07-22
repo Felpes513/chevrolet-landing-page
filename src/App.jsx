@@ -9,6 +9,7 @@ import Footer from "./components/Footer/Footer";
 import ScrollToTop from "./components/ScrollToTop";
 
 import SparkPage from "./pages/Spark/SparkPage";
+import CamaroPage from "./pages/Camaro/CamaroPage";
 
 import "./App.css";
 
@@ -33,6 +34,7 @@ function App() {
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/veiculos/spark" element={<SparkPage />} />
+        <Route path="/veiculos/camaro" element={<CamaroPage />} />
       </Routes>
     </main>
   );
